@@ -1,4 +1,4 @@
-# Face Detection
+# FaceBench
 
 Two face detectors, benchmarked on the same photos, with the failure cases kept
 in the repo instead of hidden.
